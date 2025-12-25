@@ -2,7 +2,7 @@
 
 ![Ride Booking System](https://i.ibb.co.com/RGZqj3JZ/Screenshot-2025-12-25-202606.png)
 
-## Live deployment Link: [Your deployment link will be added here]
+## Live deployment Link: https://ride-booking-frontend-vrp3.vercel.app/
 
 ## Overview
 
@@ -10,9 +10,9 @@ This is the frontend application for a Ride Booking Platform, similar to Uber or
 
 The application supports public landing pages for unauthenticated users, secure JWT-based authentication, and tailored dashboards for each role. It emphasizes polished UX with responsive design, data visualizations, real-time-like updates (via polling), and safety features like an SOS button.
 
-Live Demo: [Your live demo link will be added here]
+Live Demo: https://ride-booking-frontend-vrp3.vercel.app/
 
-GitHub Repository: [Your GitHub repository link will be added here]
+GitHub Repository: https://github.com/yourusername/ride-booking-frontend
 
 ### Testing Credentials
 
