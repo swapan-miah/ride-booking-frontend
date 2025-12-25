@@ -20,9 +20,9 @@ const CallToAction = () => {
           {/* Content */}
           <div className="text-center lg:text-left">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              Ready to Transform
+              <span className="bg-gradient-to-r from-white to-gray-100 bg-clip-text text-transparent drop-shadow-lg">Ready to Transform</span>
               <br />
-              Your Daily Commute?
+              <span className="bg-gradient-to-r from-yellow-300 via-orange-300 to-red-300 bg-clip-text text-transparent drop-shadow-lg">Your Daily Commute?</span>
             </h2>
 
             <p className="text-xl text-white/90 mb-8 leading-relaxed">

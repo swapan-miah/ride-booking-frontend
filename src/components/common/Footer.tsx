@@ -67,22 +67,22 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-primary text-primary-foreground">
+    <footer className="bg-background/95 backdrop-blur-md border-t border-border shadow-soft">
       {/* Main Footer */}
       <div className="container-width py-16">
         <div className="grid lg:grid-cols-5 gap-8">
           {/* Brand Section */}
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center space-x-2 mb-6 group">
-              <div className="p-2 bg-secondary rounded-lg shadow-medium group-hover:shadow-strong transition-all duration-300">
+              <div className="p-2 bg-gradient-hero rounded-lg shadow-medium group-hover:shadow-strong transition-all duration-300">
                 <Car className="h-6 w-6 text-white" />
               </div>
-              <span className="text-xl font-heading font-bold">
+              <span className="text-xl font-heading font-bold text-foreground">
                 RideShare Pro
               </span>
             </Link>
 
-            <p className="text-primary-foreground/80 mb-6 leading-relaxed">
+            <p className="text-muted-foreground mb-6 leading-relaxed">
               Your trusted ride-sharing platform connecting riders and drivers
               for safe, reliable, and affordable transportation.
             </p>
@@ -90,17 +90,19 @@ const Footer = () => {
             {/* Contact Info */}
             <div className="space-y-3 text-sm">
               <div className="flex items-center space-x-2">
-                <Phone className="h-4 w-4 text-secondary" />
-                <span>+88 01955-767196</span>
+                <Phone className="h-4 w-4 text-primary" />
+                <span className="text-muted-foreground">+88 01332-331964</span>
               </div>
               <div className="flex items-center space-x-2">
-                <Mail className="h-4 w-4 text-secondary" />
-                <span>support@ridesharepro.com</span>
+                <Mail className="h-4 w-4 text-primary" />
+                <span className="text-muted-foreground">
+                  support@ridesharepro.com
+                </span>
               </div>
               <div className="flex items-center space-x-2">
-                <MapPin className="h-4 w-4 text-secondary" />
-                <span>
-                  Railgate Street, Jashore, <br /> Khulna, Bangladesh
+                <MapPin className="h-4 w-4 text-primary" />
+                <span className="text-muted-foreground">
+                  Mirzapur Street, Tangail, <br /> Dhaka, Bangladesh
                 </span>
               </div>
             </div>
@@ -110,13 +112,15 @@ const Footer = () => {
           <div className="lg:col-span-4 grid md:grid-cols-4 gap-8">
             {/* Company */}
             <div>
-              <h3 className="font-semibold text-lg mb-4 text-white">Company</h3>
+              <h3 className="font-semibold text-lg mb-4 text-foreground">
+                Company
+              </h3>
               <ul className="space-y-3">
                 {footerLinks.company.map((link) => (
                   <li key={link.name}>
                     <Link
                       to={link.href}
-                      className="text-primary-foreground/80 hover:text-secondary transition-colors duration-200"
+                      className="text-muted-foreground hover:text-primary transition-colors duration-200"
                     >
                       {link.name}
                     </Link>
@@ -127,7 +131,7 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h3 className="font-semibold text-lg mb-4 text-white">
+              <h3 className="font-semibold text-lg mb-4 text-foreground">
                 Services
               </h3>
               <ul className="space-y-3">
@@ -135,7 +139,7 @@ const Footer = () => {
                   <li key={link.name}>
                     <Link
                       to={link.href}
-                      className="text-primary-foreground/80 hover:text-secondary transition-colors duration-200"
+                      className="text-muted-foreground hover:text-primary transition-colors duration-200"
                     >
                       {link.name}
                     </Link>
@@ -146,13 +150,15 @@ const Footer = () => {
 
             {/* Support */}
             <div>
-              <h3 className="font-semibold text-lg mb-4 text-white">Support</h3>
+              <h3 className="font-semibold text-lg mb-4 text-foreground">
+                Support
+              </h3>
               <ul className="space-y-3">
                 {footerLinks.support.map((link) => (
                   <li key={link.name}>
                     <Link
                       to={link.href}
-                      className="text-primary-foreground/80 hover:text-secondary transition-colors duration-200"
+                      className="text-muted-foreground hover:text-primary transition-colors duration-200"
                     >
                       {link.name}
                     </Link>
@@ -163,13 +169,15 @@ const Footer = () => {
 
             {/* Legal */}
             <div>
-              <h3 className="font-semibold text-lg mb-4 text-white">Legal</h3>
+              <h3 className="font-semibold text-lg mb-4 text-foreground">
+                Legal
+              </h3>
               <ul className="space-y-3">
                 {footerLinks.legal.map((link) => (
                   <li key={link.name}>
                     <Link
                       to={link.href}
-                      className="text-primary-foreground/80 hover:text-secondary transition-colors duration-200"
+                      className="text-muted-foreground hover:text-primary transition-colors duration-200"
                     >
                       {link.name}
                     </Link>
@@ -182,11 +190,11 @@ const Footer = () => {
       </div>
 
       {/* Bottom Section */}
-      <div className="border-t border-primary-foreground/20">
+      <div className="border-t border-border">
         <div className="container-width py-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             {/* Copyright */}
-            <p className="text-primary-foreground/80 text-sm">
+            <p className="text-muted-foreground text-sm">
               © {currentYear} RideShare Pro. All rights reserved.
             </p>
 
@@ -199,7 +207,7 @@ const Footer = () => {
                     key={index}
                     href={social.href}
                     aria-label={social.label}
-                    className="p-2 bg-primary-foreground/10 rounded-lg hover:bg-secondary hover:scale-110 transition-all duration-300"
+                    className="p-2 bg-muted rounded-lg hover:bg-primary hover:text-primary-foreground hover:scale-110 transition-all duration-300"
                   >
                     <Icon className="h-5 w-5" />
                   </a>
