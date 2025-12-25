@@ -1,4 +1,3 @@
-import heroImage from "@/assets/New-York-City.jpg";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Clock, Shield, Star } from "lucide-react";
 import { Link } from "react-router";
