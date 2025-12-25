@@ -138,10 +138,10 @@ const Pricing = () => {
         {/* Hero Section */}
         <section className="bg-gradient-hero text-white section-padding">
           <div className="container-width text-center">
-            <h1 className="text-hero mb-6">
-              Simple, Transparent
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 drop-shadow-2xl">
+              <span className="bg-gradient-to-r from-white to-gray-100 bg-clip-text text-transparent drop-shadow-lg">Simple, Transparent</span>
               <br />
-              <span className="text-secondary">Pricing</span>
+              <span className="bg-gradient-to-r from-yellow-300 via-orange-300 to-red-300 bg-clip-text text-transparent drop-shadow-lg">Pricing</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
               Choose the plan that works best for you. No surprises, no hidden

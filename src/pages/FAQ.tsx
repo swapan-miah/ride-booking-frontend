@@ -151,10 +151,10 @@ const FAQ = () => {
         {/* Hero Section */}
         <section className="bg-gradient-hero text-white section-padding">
           <div className="container-width text-center">
-            <h1 className="text-hero mb-6">
-              How Can We
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 drop-shadow-2xl">
+              <span className="bg-gradient-to-r from-white to-gray-100 bg-clip-text text-transparent drop-shadow-lg">How Can We</span>
               <br />
-              <span className="text-secondary">Help You?</span>
+              <span className="bg-gradient-to-r from-blue-300 via-cyan-300 to-teal-300 bg-clip-text text-transparent drop-shadow-lg">Help You?</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto mb-8">
               Find answers to common questions about RideShare Pro. Can't find

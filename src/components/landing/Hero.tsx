@@ -5,15 +5,15 @@ import { Link } from "react-router";
 
 const Hero = () => {
   return (
-    <section className="relative overflow-hidden bg-gradient-hero min-h-[90vh] flex items-center">
-      {/* Background Image with Overlay */}
+    <section className="relative overflow-hidden bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 min-h-[95vh] flex items-center">
+      {/* Animated Background Pattern */}
       <div className="absolute inset-0">
-        <img
-          src={heroImage}
-          alt="Modern city with ride-sharing technology"
-          className="w-full h-full object-cover opacity-20"
-        />
-        <div className="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary/70 to-secondary/80"></div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(120,119,198,0.3),rgba(255,255,255,0))]" />
+        <div className="absolute top-0 left-0 w-full h-full">
+          <div className="absolute top-20 left-20 w-72 h-72 bg-purple-500/20 rounded-full blur-3xl animate-pulse" />
+          <div className="absolute bottom-20 right-20 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl animate-pulse animation-delay-1000" />
+          <div className="absolute top-1/2 left-1/2 w-80 h-80 bg-pink-500/20 rounded-full blur-3xl animate-pulse animation-delay-2000" />
+        </div>
       </div>
 
       {/* Floating Elements */}
@@ -38,22 +38,26 @@ const Hero = () => {
           {/* Content */}
           <div className="text-center lg:text-left">
             <div className="animate-fade-in-up">
-              <h1 className="text-hero text-white mb-6">
-                Your Ride,
-                <br />
-                <span className="text-secondary">Anytime</span>
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-black text-white mb-8 leading-tight">
+                <span className="block bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent animate-fade-in-up">
+                  Ride
+                </span>
+                <span className="block text-white animate-fade-in-up animation-delay-300">
+                  Smart
+                </span>
               </h1>
 
-              <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed">
-                Experience seamless transportation with our reliable
-                ride-sharing platform. Safe, fast, and affordable rides at your
-                fingertips.
+              <p className="text-xl md:text-2xl text-gray-300 mb-10 leading-relaxed max-w-2xl animate-fade-in-up animation-delay-500">
+                Experience the future of transportation. Book rides instantly, track in real-time, and travel with confidence.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-12">
-                <Button asChild className="btn-hero text-lg px-8 py-4">
-                  <Link to="/register" className="flex items-center space-x-2">
-                    <span>Get Started</span>
+              <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start mb-16 animate-fade-in-up animation-delay-700">
+                <Button
+                  asChild
+                  className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 text-white text-lg px-12 py-6 rounded-full shadow-2xl hover:shadow-purple-500/25 transition-all duration-300 transform hover:scale-105"
+                >
+                  <Link to="/register" className="flex items-center space-x-3">
+                    <span>Start Riding</span>
                     <ArrowRight className="h-5 w-5" />
                   </Link>
                 </Button>
@@ -61,9 +65,9 @@ const Hero = () => {
                 <Button
                   asChild
                   variant="outline"
-                  className="btn-outline-primary text-lg px-8 py-4 border-white text-teal-700 hover:bg-white hover:text-primary"
+                  className="text-lg px-12 py-6 rounded-full border-2 border-white/30 text-white bg-white/10 backdrop-blur-md hover:bg-white/20 transition-all duration-300 shadow-xl"
                 >
-                  <Link to="/features">Learn More</Link>
+                  <Link to="/features">How It Works</Link>
                 </Button>
               </div>
 

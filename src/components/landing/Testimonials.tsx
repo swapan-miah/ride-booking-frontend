@@ -4,51 +4,51 @@ import { Quote, Star } from "lucide-react";
 const Testimonials = () => {
   const testimonials = [
     {
-      name: "Sarah Johnson",
-      role: "Regular Rider",
+      name: "রাহুল আহমেদ",
+      role: "নিয়মিত যাত্রী",
       rating: 5,
       comment:
-        "RideShare Pro has completely changed how I commute. The drivers are professional, the app is intuitive, and I always feel safe during my rides.",
+        "RideShare Pro আমার দৈনন্দিন যাতায়াতকে অনেক সহজ করে দিয়েছে। ড্রাইভাররা খুবই ভদ্র এবং গাড়িগুলো পরিষ্কার-পরিচ্ছন্ন।",
       avatar: "👩‍💼",
     },
     {
-      name: "Michael Chen",
-      role: "Professional Driver",
+      name: "ফাতেমা খাতুন",
+      role: "পেশাদার ড্রাইভার",
       rating: 5,
       comment:
-        "As a driver, I love the flexibility and earning potential. The platform treats drivers fairly and the rider community is respectful.",
+        "ড্রাইভার হিসেবে এই প্ল্যাটফর্মে কাজ করে খুবই সন্তুষ্ট। ভালো আয় এবং নমনীয় কাজের সময়।",
       avatar: "👨‍🚗",
     },
     {
-      name: "Emily Rodriguez",
-      role: "Business Traveler",
+      name: "করিম উদ্দিন",
+      role: "ব্যবসায়িক ভ্রমণকারী",
       rating: 5,
       comment:
-        "Perfect for business travel! Reliable, punctual, and professional service every time. The real-time tracking gives me peace of mind.",
+        "অফিসের কাজে নিয়মিত ব্যবহার করি। সময়মতো পৌঁছানো এবং নিরাপদ যাত্রার জন্য এটি আমার প্রথম পছন্দ।",
       avatar: "👩‍💻",
     },
     {
-      name: "David Thompson",
-      role: "Daily Commuter",
+      name: "সালমা বেগম",
+      role: "দৈনিক যাত্রী",
       rating: 5,
       comment:
-        "I use RideShare Pro daily for work commutes. Consistently great service, fair pricing, and the emergency features make me feel secure.",
+        "প্রতিদিন অফিস যাওয়ার জন্য ব্যবহার করি। দাম সাশ্রয়ী এবং সেবা অসাধারণ। জরুরি সুবিধাগুলো খুবই কাজের।",
       avatar: "👨‍💼",
     },
     {
-      name: "Lisa Park",
-      role: "Weekend Rider",
+      name: "তানভীর হাসান",
+      role: "সাপ্তাহিক যাত্রী",
       rating: 5,
       comment:
-        "Great for weekend outings and social events. The drivers are friendly, cars are clean, and the payment system is seamless.",
+        "সপ্তাহান্তে বন্ধুদের সাথে ঘুরতে যাওয়ার জন্য ব্যবহার করি। পেমেন্ট সিস্টেম খুবই সহজ এবং নিরাপদ।",
       avatar: "👩‍🎨",
     },
     {
-      name: "James Wilson",
-      role: "Senior Driver",
+      name: "নাসির আলী",
+      role: "অভিজ্ঞ ড্রাইভার",
       rating: 5,
       comment:
-        "Been driving for RideShare Pro for 2 years. Excellent support team, fair policies, and steady income opportunities.",
+        "২ বছর ধরে এই প্ল্যাটফর্মে কাজ করছি। সাপোর্ট টিম খুবই সহায়ক এবং নীতিমালা ন্যায্য।",
       avatar: "👨‍🦳",
     },
   ];

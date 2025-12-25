@@ -77,10 +77,10 @@ const Features = () => {
         {/* Hero Section */}
         <section className="bg-gradient-hero text-white section-padding">
           <div className="container-width text-center">
-            <h1 className="text-hero mb-6">
-              Features That Make Us
+            <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 drop-shadow-2xl">
+              <span className="bg-gradient-to-r from-white to-gray-100 bg-clip-text text-transparent drop-shadow-lg">Features That Make Us</span>
               <br />
-              <span className="text-secondary">Different</span>
+              <span className="bg-gradient-to-r from-cyan-300 via-blue-300 to-purple-300 bg-clip-text text-transparent drop-shadow-lg">Different</span>
             </h1>
             <p className="text-xl md:text-2xl text-white/90 max-w-3xl mx-auto">
               Discover the advanced features and capabilities that make
